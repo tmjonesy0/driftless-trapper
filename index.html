@@ -1,9 +1,46 @@
 # driftless-trapper-site
 <!DOCTYPE html>
 <html>
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <img src="IMG_2216.png" alt="Driftless Trapper logo" class="site-logo">
+  </a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 <head>
   <title>Driftless Trapper</title>
   <style>
+    .site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  background-color: #1f2e1f;
+}
+
+.site-logo {
+  display: block;
+  height: 48px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.site-header nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
     body {
       font-family: Georgia, serif;
       text-align: center;
