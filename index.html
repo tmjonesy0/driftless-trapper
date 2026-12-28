@@ -1,30 +1,36 @@
-
 <!DOCTYPE html>
-<html>
-<header class="site-header">
-  <a href="index.html" class="brand">
-    <img src="IMG_2216.png" alt="Driftless Trapper logo" class="site-logo">
-  </a>
-</header>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Driftless Trapper</title>
-  <style>
-  .site-header {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 2rem 1rem;
-  background-color: #f5f2eb; /* Warm off-white background */
-}
 
-.site-logo {
-  display: block;
-  width: 100%;
-  max-width: 400px;
-  height: auto;
-  background: transparent;
-  mix-blend-mode: multiply; /* Drops the white square automatically */
-}
+  <!-- Favicon & Link Preview Tags -->
+  <link rel="icon" type="image/png" href="IMG_2216.png">
+  <meta property="og:title" content="Driftless Trapper">
+  <meta property="og:description" content="Focused on trapping, conservation, and the Driftless Region.">
+  <meta property="og:image" content="https://driftlesstrapper.com/IMG_2216.png">
+  <meta property="og:url" content="https://driftlesstrapper.com">
+  <meta property="og:type" content="website">
+
+  <style>
+    .site-header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem 1rem;
+      background-color: #f5f2eb; /* Warm off-white background */
+    }
+
+    .site-logo {
+      display: block;
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      background: transparent;
+      mix-blend-mode: multiply; /* Drops the white square automatically */
+    }
+
     body {
       font-family: Georgia, serif;
       text-align: center;
@@ -53,112 +59,120 @@
       border-radius: 5px;
       margin-top: 30px;
     }
+
     .contact-container {
-  max-width: 550px;
-  margin: 2rem auto;
-  padding: 1.5rem;
-  background-color: #f9f9f9;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  font-family: system-ui, -apple-system, sans-serif;
-}
+      max-width: 550px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background-color: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
 
-.contact-container h2 {
-  margin-top: 0;
-  color: #222;
-}
+    .contact-container h2 {
+      margin-top: 0;
+      color: #222;
+    }
 
-.form-group {
-  margin-bottom: 1.2rem;
-}
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
 
-.form-group label {
-  display: block;
-  margin-bottom: 0.4rem;
-  font-weight: 600;
-  color: #333;
-  font-size: 0.95rem;
-}
+    .form-group label {
+      display: block;
+      margin-bottom: 0.4rem;
+      font-weight: 600;
+      color: #333;
+      font-size: 0.95rem;
+    }
 
-.form-group input,
-.form-group textarea {
-  width: 100%;
-  padding: 0.75rem;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  font-size: 1rem;
-  box-sizing: border-box;
-}
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+      box-sizing: border-box;
+    }
 
-.form-group input:focus,
-.form-group textarea:focus {
-  outline: none;
-  border-color: #2c5e2e;
-}
+    .form-group input:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #2c5e2e;
+    }
 
-.submit-btn {
-  width: 100%;
-  padding: 0.85rem;
-  background-color: #2c5e2e;
-  color: #fff;
-  border: none;
-  border-radius: 4px;
-  font-size: 1rem;
-  font-weight: 600;
-  cursor: pointer;
-}
+    .submit-btn {
+      width: 100%;
+      padding: 0.85rem;
+      background-color: #2c5e2e;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
 
-.submit-btn:hover {
-  background-color: #1f4420;
-}
+    .submit-btn:hover {
+      background-color: #1f4420;
+    }
   </style>
 </head>
 <body>
 
-<h1>DRIFTLESS TRAPPER</h1>
+  <header class="site-header">
+    <a href="index.html" class="brand">
+      <img src="IMG_2216.png" alt="Driftless Trapper logo" class="site-logo">
+    </a>
+  </header>
 
-<h2>La Crescent, Minnesota</h2>
+  <h1>DRIFTLESS TRAPPER</h1>
 
-<p>Est. 2025</p>
+  <h2>La Crescent, Minnesota</h2>
 
-<p>
-Focused on trapping, conservation, and the Driftless Region.
-</p>
+  <p>Est. 2025</p>
 
-<a href="#" class="button">Coming Soon</a>
+  <p>
+    Focused on trapping, conservation, and the Driftless Region.
+  </p>
 
-<section id="contact" class="contact-container">
-  <h2>Get in Touch</h2>
-  <p>Send a message for inquiries, trapping info, or service requests.</p>
+  <a href="#" class="button">Coming Soon</a>
 
-  <form action="https://formsubmit.co/bc62bed59a31d605ba1ca7086a3968ca" method="POST">
-    <input type="hidden" name="_subject" value="New message from driftlesstrapper.com">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_next" value="https://driftlesstrapper.com/thanks.html">
-    <input type="text" name="_honey" style="display:none">
+  <section id="contact" class="contact-container">
+    <h2>Get in Touch</h2>
+    <p>Send a message for inquiries, trapping info, or service requests.</p>
 
-    <div class="form-group">
-      <label for="name">Name</label>
-      <input type="text" id="name" name="name" placeholder="Your name" required>
-    </div>
+    <form action="https://formsubmit.co/bc62bed59a31d605ba1ca7086a3968ca" method="POST">
+      <input type="hidden" name="_subject" value="New message from driftlesstrapper.com">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://driftlesstrapper.com/thanks.html">
+      <input type="text" name="_honey" style="display:none">
 
-    <div class="form-group">
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" placeholder="your@email.com" required>
-    </div>
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+      </div>
 
-    <div class="form-group">
-      <label for="phone">Phone (Optional)</label>
-      <input type="tel" id="phone" name="phone" placeholder="(555) 555-5555">
-    </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+      </div>
 
-    <div class="form-group">
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
-    </div>
+      <div class="form-group">
+        <label for="phone">Phone (Optional)</label>
+        <input type="tel" id="phone" name="phone" placeholder="(555) 555-5555">
+      </div>
 
-    <button type="submit" class="submit-btn">Send Message</button>
-  </form>
-</section>  
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+  </section>
+
 </body>
 </html>
